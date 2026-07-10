@@ -1,0 +1,23 @@
+
+body{margin:0;font-family:Arial,sans-serif;background:#f5f5f5;color:#222}
+.container{width:90%;max-width:1200px;margin:auto}
+header{background:#000;color:#fff;position:sticky;top:0}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:15px 0}
+nav a{color:#fff;text-decoration:none;margin-left:20px}
+.hero{background:linear-gradient(135deg,#111,#444);color:#fff;padding:100px 20px;text-align:center}
+.hero h2{font-size:48px}
+.actions{margin-top:20px}
+.btn{padding:14px 22px;border-radius:8px;text-decoration:none;margin:5px;display:inline-block}
+.primary{background:#facc15;color:#000}
+.whatsapp{background:#16a34a;color:#fff}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding:40px 0;text-align:center}
+.stats h3{font-size:38px;color:#eab308}
+.section{padding:60px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.card{background:#fff;padding:20px;border-radius:12px;box-shadow:0 2px 8px rgba(0,0,0,.1)}
+.dark{background:#111;color:#fff}
+.dark .card{color:#222}
+iframe{width:100%;height:400px;border:0;border-radius:12px}
+footer{background:#000;color:#aaa;text-align:center;padding:20px}
+.floating{position:fixed;bottom:20px;right:20px;background:#16a34a;color:#fff;text-decoration:none;padding:16px;border-radius:50%;font-size:24px}
+@media(max-width:768px){.hero h2{font-size:34px}.stats{grid-template-columns:1fr 1fr}}
